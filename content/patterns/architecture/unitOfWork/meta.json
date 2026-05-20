@@ -1,0 +1,11 @@
+{
+  "title": "Unit of Work",
+  "subtitle": "Maintain a list of changes in a transaction and commit them atomically",
+  "tags": [
+    "Architecture",
+    "Pattern",
+    "Persistence",
+    "Data Access"
+  ],
+  "order": 7
+}

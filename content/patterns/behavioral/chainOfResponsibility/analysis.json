@@ -1,0 +1,13 @@
+{
+  "pros": [
+    "Decouples sender from handler",
+    "Runtime chain composition",
+    "Single Responsibility per handler"
+  ],
+  "cons": [
+    "Request may go unhandled",
+    "Chain order bugs are subtle",
+    "Hard to debug mid-chain"
+  ],
+  "when": "Use when more than one object may handle a request and the handler isn't known upfront. Perfect for approval workflows, validation pipelines, and feature flags."
+}

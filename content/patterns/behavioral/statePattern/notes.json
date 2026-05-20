@@ -1,0 +1,5 @@
+[
+  "**Stateless** is the recommended library for local state machines — clean DSL, no overhead.",
+  "For **distributed state machines** (across services), use MassTransit sagas.",
+  "In DDD, prefer encoding state machine logic **inside the aggregate** rather than as a separate state class hierarchy."
+]

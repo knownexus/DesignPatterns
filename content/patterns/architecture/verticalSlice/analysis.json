@@ -1,0 +1,14 @@
+{
+  "pros": [
+    "Features are self-contained and easy to find",
+    "Low coupling between features",
+    "No unnecessary abstractions",
+    "Changes to one feature don't ripple to others"
+  ],
+  "cons": [
+    "Potential code duplication across features",
+    "Harder to enforce cross-cutting concerns consistently",
+    "Can drift from clean domain model if not disciplined"
+  ],
+  "when": "Use when your team struggles to find where feature code lives, when features are largely independent, or when you want to move fast without over-engineering abstractions."
+}

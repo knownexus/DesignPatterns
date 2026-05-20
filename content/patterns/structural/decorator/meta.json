@@ -1,0 +1,10 @@
+{
+  "title": "Decorator",
+  "subtitle": "Add behaviour to objects dynamically without modifying them",
+  "tags": [
+    "Structural",
+    "GoF",
+    "Scrutor"
+  ],
+  "order": 16
+}

@@ -1,0 +1,1 @@
+Strategy defines a family of algorithms, encapsulates each one, and makes them interchangeable. Eliminates complex if/switch statements for algorithm selection and makes adding new algorithms trivial — just add a new class.

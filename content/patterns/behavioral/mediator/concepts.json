@@ -1,0 +1,18 @@
+[
+  {
+    "name": "IRequest<T>",
+    "desc": "A command or query that expects a response of type T."
+  },
+  {
+    "name": "IRequestHandler<TReq,TRes>",
+    "desc": "Handles exactly one request type. One handler per command/query."
+  },
+  {
+    "name": "INotification",
+    "desc": "A domain event. Published to ALL registered INotificationHandler<T> implementations."
+  },
+  {
+    "name": "IPipelineBehavior",
+    "desc": "MediatR middleware. Wraps every request for cross-cutting concerns."
+  }
+]

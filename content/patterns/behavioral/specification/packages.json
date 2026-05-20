@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Ardalis.Specification",
+    "desc": "Ready-made specification base class with EF Core integration, sorting, paging, and includes.",
+    "cmd": "dotnet add package Ardalis.Specification"
+  },
+  {
+    "name": "Ardalis.Specification.EntityFrameworkCore",
+    "desc": "EF Core evaluator for Ardalis.Specification. Handles Include(), OrderBy(), pagination.",
+    "cmd": "dotnet add package Ardalis.Specification.EntityFrameworkCore"
+  }
+]

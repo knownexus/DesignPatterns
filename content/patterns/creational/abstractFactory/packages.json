@@ -1,0 +1,7 @@
+[
+  {
+    "name": "(none)",
+    "desc": "Pure C# pattern. Cloud-specific packages depend on your target platform.",
+    "cmd": "dotnet add package Azure.Storage.Blobs  # or AWSSDK.S3"
+  }
+]

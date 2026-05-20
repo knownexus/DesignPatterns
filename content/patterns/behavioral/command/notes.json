@@ -1,0 +1,4 @@
+[
+  "GoF Command differs from CQRS Commands — GoF focuses on **undo/redo** capability. CQRS focuses on **intent-based write operations**.",
+  "For user-facing undo in UI apps, consider **Memento pattern** as an alternative for capturing full state snapshots."
+]

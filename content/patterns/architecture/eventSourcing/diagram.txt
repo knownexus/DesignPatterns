@@ -1,0 +1,29 @@
+
+  TRADITIONAL APPROACH (current state only):
+  
+  Orders table:
+  +-------+-----------+--------+-------------+
+  | Id    | Status    | Total  | CustomerId  |
+  +-------+-----------+--------+-------------+
+  | ord-1 | Shipped   | 150.00 | cust-99     |
+  +-------+-----------+--------+-------------+
+  (history lost — why was it cancelled then re-opened?)
+
+  EVENT SOURCING (full history):
+  
+  Events table (append-only):
+  +--------+-------------------+------------------------+----------+
+  | SeqNo  | Type              | Data                   | When     |
+  +--------+-------------------+------------------------+----------+
+  |   1    | OrderCreated      | {custId: 99}           | 09:00:01 |
+  |   2    | ItemAdded         | {prod: "A", qty: 2}    | 09:00:05 |
+  |   3    | DiscountApplied   | {pct: 10}              | 09:00:08 |
+  |   4    | OrderSubmitted    | {total: 150.00}        | 09:01:00 |
+  |   5    | PaymentReceived   | {txn: "stripe_abc"}    | 09:02:30 |
+  |   6    | OrderShipped      | {tracking: "DHL-123"}  | 11:00:00 |
+  +--------+-------------------+------------------------+----------+
+
+  Current state  = replay events 1..6
+  State at 09:01 = replay events 1..4
+  Audit trail    = the event table itself
+  New projection = process event stream from the beginning

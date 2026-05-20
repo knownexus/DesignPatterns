@@ -1,0 +1,14 @@
+{
+  "pros": [
+    "Guaranteed at-least-once event delivery",
+    "Atomic data + event write",
+    "No distributed transactions needed",
+    "Works with any message broker"
+  ],
+  "cons": [
+    "At-least-once means consumers must be idempotent",
+    "Extra DB table and polling overhead",
+    "Small latency on event delivery (polling interval)"
+  ],
+  "when": "Use whenever you need to publish events after persisting data changes in a distributed system. Essential in microservices. Unnecessary in single-process monoliths with in-process event dispatch."
+}

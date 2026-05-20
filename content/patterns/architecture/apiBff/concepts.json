@@ -1,0 +1,26 @@
+[
+  {
+    "name": "API Gateway",
+    "desc": "Single entry point for all external clients. Handles cross-cutting concerns so downstream services don't have to."
+  },
+  {
+    "name": "BFF (Backend for Frontend)",
+    "desc": "A dedicated backend built for a specific frontend. Owned by the frontend team. Returns data shaped for that client."
+  },
+  {
+    "name": "Request Aggregation",
+    "desc": "Combine multiple downstream calls into one response. e.g. GetOrderWithCustomerAndInventory."
+  },
+  {
+    "name": "YARP",
+    "desc": "Yet Another Reverse Proxy — Microsoft's high-performance reverse proxy library for building gateways in ASP.NET Core."
+  },
+  {
+    "name": "Rate Limiting",
+    "desc": "Throttle requests to protect downstream services. ASP.NET Core 7+ has built-in rate limiting middleware."
+  },
+  {
+    "name": "Circuit Breaker",
+    "desc": "Temporarily block requests to a failing service. Polly is the standard .NET library for this."
+  }
+]

@@ -1,0 +1,16 @@
+
+  Order
+  +-- State: IOrderState
+       |
+  +----+-------+----------+
+  |            |          |
+  DraftState  SubmittedState  ShippedState
+  |            |          |
+  AddLine()   [no-op]    [no-op]
+  Submit()    Cancel()   [no-op]
+              Ship()     Track()
+
+  State transitions:
+  Draft --> Submitted --> Shipped --> Delivered
+    |                        |
+    +-------> Cancelled <----+

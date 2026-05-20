@@ -1,0 +1,11 @@
+{
+  "title": "Clean Architecture",
+  "subtitle": "Outer layers depend on inner layers — never the reverse",
+  "tags": [
+    "Architecture",
+    "Layers",
+    "Testability",
+    "SOLID"
+  ],
+  "order": 1
+}

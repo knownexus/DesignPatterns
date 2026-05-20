@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Specification",
+    "desc": "An object that encapsulates a rule and can evaluate whether an entity satisfies it."
+  },
+  {
+    "name": "Expression Tree",
+    "desc": "Using Expression<Func<T,bool>> allows EF Core to translate the specification to SQL."
+  },
+  {
+    "name": "Composability",
+    "desc": "And(), Or(), Not() methods combine specifications into complex rules from simple named ones."
+  }
+]

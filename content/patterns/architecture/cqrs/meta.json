@@ -1,0 +1,11 @@
+{
+  "title": "CQRS",
+  "subtitle": "Separate read and write models — optimise each independently",
+  "tags": [
+    "Architecture",
+    "Performance",
+    "Scalability",
+    "MediatR"
+  ],
+  "order": 2
+}

@@ -1,0 +1,7 @@
+[
+  {
+    "name": "(none)",
+    "desc": "ASP.NET Core middleware is built-in. Custom handlers are pure C#.",
+    "cmd": "# Built into ASP.NET Core"
+  }
+]

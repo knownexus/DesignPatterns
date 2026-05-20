@@ -1,0 +1,11 @@
+
+  AbstractDataImporter (template)
+  +-- Import()                    <-- fixed algorithm skeleton
+       +-- ReadData()             <-- abstract / override
+       +-- TransformData()        <-- abstract / override
+       +-- ValidateData()         <-- virtual (default behaviour)
+       +-- PersistData()          <-- abstract / override
+
+  CsvImporter  : AbstractDataImporter
+  JsonImporter : AbstractDataImporter
+  XmlImporter  : AbstractDataImporter

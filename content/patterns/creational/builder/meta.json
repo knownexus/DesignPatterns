@@ -1,0 +1,9 @@
+{
+  "title": "Builder",
+  "subtitle": "Construct complex objects step by step with a fluent API",
+  "tags": [
+    "Creational",
+    "GoF"
+  ],
+  "order": 12
+}

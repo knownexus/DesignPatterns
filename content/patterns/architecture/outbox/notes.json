@@ -1,0 +1,5 @@
+[
+  "**Easiest option**: Use MassTransit's built-in outbox — `services.AddMassTransit(x => { x.AddEntityFrameworkOutbox<AppDbContext>(...); })`. Zero custom code needed.",
+  "Add `[DisallowConcurrentExecution]` to your Quartz job to prevent duplicate processing in multi-instance deployments.",
+  "Consumers **must be idempotent**. Use the Inbox pattern (track processed event IDs) or make operations naturally idempotent (upserts instead of inserts)."
+]

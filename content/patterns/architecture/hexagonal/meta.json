@@ -1,0 +1,11 @@
+{
+  "title": "Hexagonal Architecture",
+  "subtitle": "Ports & Adapters — isolate your application core from all external systems",
+  "tags": [
+    "Architecture",
+    "Ports",
+    "Adapters",
+    "Testability"
+  ],
+  "order": 5
+}

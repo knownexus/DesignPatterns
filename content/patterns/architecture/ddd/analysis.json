@@ -1,0 +1,15 @@
+{
+  "pros": [
+    "Aligns code with business language",
+    "Handles complex domains well",
+    "Rich domain models — logic lives in domain, not services",
+    "Clear invariant enforcement via aggregates"
+  ],
+  "cons": [
+    "Steep learning curve",
+    "Overkill for CRUD-only apps",
+    "Requires deep domain collaboration",
+    "More upfront design investment"
+  ],
+  "when": "Use DDD when your application has complex, evolving business rules and domain experts you can collaborate with. Avoid for simple CRUD applications — the overhead is not justified."
+}

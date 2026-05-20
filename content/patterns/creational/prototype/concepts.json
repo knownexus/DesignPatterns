@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Shallow Clone",
+    "desc": "Copies the object, shares references to nested objects. MemberwiseClone() does this."
+  },
+  {
+    "name": "Deep Clone",
+    "desc": "Copies the object and all nested objects recursively. Fully independent."
+  },
+  {
+    "name": "C# Records with 'with'",
+    "desc": "Records give you built-in non-destructive mutation — the idiomatic modern prototype."
+  }
+]

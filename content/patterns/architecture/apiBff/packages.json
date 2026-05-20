@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Yarp.ReverseProxy",
+    "desc": "Microsoft's production-grade reverse proxy library. Build API Gateways and BFFs with zero infrastructure.",
+    "cmd": "dotnet add package Yarp.ReverseProxy"
+  },
+  {
+    "name": "Microsoft.Extensions.Http.Resilience",
+    "desc": ".NET 8+ standard resilience pipeline (retry, circuit breaker, hedging) for HttpClient. Built on Polly v8.",
+    "cmd": "dotnet add package Microsoft.Extensions.Http.Resilience"
+  },
+  {
+    "name": "Polly",
+    "desc": "Resilience library for circuit breakers, retries, timeouts, and fallbacks. Industry standard.",
+    "cmd": "dotnet add package Polly.Extensions.Http"
+  },
+  {
+    "name": "Microsoft.AspNetCore.RateLimiting",
+    "desc": "Built-in rate limiting middleware (ASP.NET Core 7+). No extra packages needed in .NET 8.",
+    "cmd": "# Built into ASP.NET Core 7+"
+  }
+]

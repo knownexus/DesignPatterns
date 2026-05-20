@@ -1,0 +1,12 @@
+{
+  "pros": [
+    "Ensures product family consistency",
+    "Swap entire technology families at config time",
+    "Open/Closed — add new families without modifying consumers"
+  ],
+  "cons": [
+    "More interfaces and classes",
+    "Hard to add new product types to an existing factory"
+  ],
+  "when": "Use when you need to create families of related objects that must be consistent, and when you anticipate needing to swap the entire family (cloud provider, UI theme, database vendor)."
+}

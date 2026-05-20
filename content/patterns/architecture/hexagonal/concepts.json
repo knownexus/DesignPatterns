@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Port (Driving)",
+    "desc": "An interface that defines HOW external actors can drive your application. e.g. IOrderService, ICustomerService."
+  },
+  {
+    "name": "Port (Driven)",
+    "desc": "An interface your application uses to talk to external systems. e.g. IOrderRepository, IEmailSender, IMessageBroker."
+  },
+  {
+    "name": "Adapter (Driving)",
+    "desc": "Translates external input into calls to a driving port. e.g. HTTP Controller, gRPC handler, CLI command."
+  },
+  {
+    "name": "Adapter (Driven)",
+    "desc": "Implements a driven port for a specific technology. e.g. EF Core repository, SendGrid email sender, RabbitMQ publisher."
+  },
+  {
+    "name": "Application Core",
+    "desc": "Pure business logic. Knows only about ports (interfaces). Zero framework or technology dependencies."
+  },
+  {
+    "name": "Test Adapter",
+    "desc": "A fake/stub implementation of a port. Allows the entire application core to be tested with no infrastructure."
+  }
+]

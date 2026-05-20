@@ -1,0 +1,14 @@
+{
+  "pros": [
+    "Business logic fully testable without DB",
+    "Framework-independent domain",
+    "Clear team boundaries",
+    "Easy to swap databases/frameworks"
+  ],
+  "cons": [
+    "More projects and files",
+    "Can feel heavy for simple apps",
+    "Indirection can obscure request flow"
+  ],
+  "when": "Use when you need independently testable business logic, when you anticipate replacing your database or framework, or when multiple teams work on the same codebase and need clear boundaries."
+}

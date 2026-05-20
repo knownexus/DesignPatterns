@@ -1,0 +1,43 @@
+
+  WITHOUT OUTBOX — Dual-Write Risk:
+  
+  +------------+     +------------+     +-----------+
+  | Save Order | --> | Commit TX  | --> | Publish   |
+  +------------+     +------------+     | to Broker |
+                                        +-----------+
+                                              ^
+                           CRASH HERE? Order saved,
+                           event never published. Inconsistency!
+
+  WITH OUTBOX — Atomic + Reliable:
+  
+  +-------------------------------------------+
+  |          SINGLE DATABASE TRANSACTION       |
+  |  +------------------+  +---------------+  |
+  |  | INSERT INTO      |  | INSERT INTO   |  |
+  |  | Orders ...       |  | OutboxMessages|  |
+  |  | (your data)      |  | (the event)   |  |
+  |  +------------------+  +---------------+  |
+  |         Both succeed or both fail          |
+  +-------------------------------------------+
+               |
+               | (background job — every 10s)
+               v
+  +-------------------------------------------+
+  |  OUTBOX PROCESSOR (Quartz.NET / Worker)   |
+  |  1. SELECT unprocessed rows from Outbox   |
+  |  2. Publish each event to broker          |
+  |  3. Mark rows as ProcessedAt = UtcNow     |
+  +-------------------------------------------+
+               |
+               v
+  +-------------------------------------------+
+  |  MESSAGE BROKER                           |
+  |  RabbitMQ / Azure Service Bus / Kafka     |
+  +-------------------------------------------+
+               |
+               v
+  +-------------------------------------------+
+  |  CONSUMERS (must be idempotent!)          |
+  |  Check InboxMessages to deduplicate       |
+  +-------------------------------------------+

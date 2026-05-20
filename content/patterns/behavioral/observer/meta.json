@@ -1,0 +1,10 @@
+{
+  "title": "Observer",
+  "subtitle": "Publish-subscribe — notify many objects when one changes state",
+  "tags": [
+    "Behavioral",
+    "GoF",
+    "MediatR"
+  ],
+  "order": 20
+}

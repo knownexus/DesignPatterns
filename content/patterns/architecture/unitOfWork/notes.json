@@ -1,0 +1,6 @@
+[
+  "**EF Core's DbContext is already a Unit of Work** — you don't need to build one from scratch. Just register it as IUnitOfWork.",
+  "Register `AddScoped<IUnitOfWork>(sp => sp.GetRequiredService<AppDbContext>())` so your handlers receive IUnitOfWork without depending on EF Core.",
+  "**Dispatch domain events AFTER SaveChanges** — never before. If the commit fails, events should not have fired.",
+  "Use the **TransactionBehaviour pipeline behaviour** to wrap all commands in a transaction automatically."
+]

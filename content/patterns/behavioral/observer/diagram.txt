@@ -1,0 +1,12 @@
+
+  Subject (raises events)
+    |
+    +-- OrderSubmittedEvent
+          |
+          +--> SendConfirmationEmailHandler
+          +--> DeductInventoryHandler
+          +--> UpdateAnalyticsHandler
+          +--> NotifyWarehouseHandler
+
+  All handlers called independently.
+  Order doesn't know about any handler.

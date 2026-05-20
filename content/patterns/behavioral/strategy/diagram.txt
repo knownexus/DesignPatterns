@@ -1,0 +1,8 @@
+
+  Context --> IShippingStrategy
+                    |
+         +----------+----------+
+         |          |          |
+      Standard   Express    Free
+      Shipping   Shipping   Shipping
+      (5 days)   (1 day)    (7 days)

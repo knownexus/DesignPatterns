@@ -1,0 +1,11 @@
+{
+  "title": "Event Sourcing",
+  "subtitle": "Store the history of events — derive current state by replaying them",
+  "tags": [
+    "Architecture",
+    "Audit",
+    "Temporal",
+    "CQRS"
+  ],
+  "order": 4
+}

@@ -1,0 +1,4 @@
+[
+  "**Prefer composition over inheritance** in modern C# — delegate-based pipelines are more flexible than abstract base classes.",
+  "Template Method through inheritance violates the Open/Closed Principle less elegantly than strategy/composition."
+]

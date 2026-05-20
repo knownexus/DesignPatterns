@@ -1,0 +1,7 @@
+[
+  {
+    "name": "MediatR",
+    "desc": "Standard .NET observer/publisher implementation via INotificationHandler<T>.",
+    "cmd": "dotnet add package MediatR"
+  }
+]

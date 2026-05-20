@@ -1,0 +1,10 @@
+{
+  "title": "Mediator",
+  "subtitle": "Route all communication through a central object — reduce direct dependencies",
+  "tags": [
+    "Behavioral",
+    "GoF",
+    "MediatR"
+  ],
+  "order": 21
+}

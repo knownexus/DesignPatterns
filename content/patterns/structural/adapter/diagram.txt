@@ -1,0 +1,6 @@
+
+  Client --> IPaymentGateway (Target)
+                  |
+             StripeAdapter  (wraps)
+                  |
+             LegacyStripeClient (Adaptee — do not modify)

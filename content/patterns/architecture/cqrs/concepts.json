@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Command",
+    "desc": "Intent to change state. Named imperatively: PlaceOrderCommand, CancelSubscriptionCommand. Never returns data — only a result/ID."
+  },
+  {
+    "name": "Query",
+    "desc": "Request for data. No side effects allowed. Returns a DTO shaped for the caller's needs. Can bypass the domain model entirely."
+  },
+  {
+    "name": "Handler",
+    "desc": "A single class that processes one command or query. Follows Single Responsibility religiously."
+  },
+  {
+    "name": "Pipeline Behaviour",
+    "desc": "MediatR middleware. Wraps every command/query for cross-cutting concerns: logging, validation, transactions, caching."
+  },
+  {
+    "name": "Read Model",
+    "desc": "A denormalised, query-optimised view of data. Can be SQL views, cached projections, or a separate read database."
+  },
+  {
+    "name": "Write Model",
+    "desc": "The rich domain model with all business rules. Only used on the command (write) side."
+  }
+]

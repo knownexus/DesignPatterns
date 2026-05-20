@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Creator",
+    "desc": "Declares the factory method. May provide a default implementation."
+  },
+  {
+    "name": "Concrete Creator",
+    "desc": "Overrides the factory method to return a specific product."
+  },
+  {
+    "name": "Static Factory Method",
+    "desc": "Named constructors on the class itself — a common lightweight variant (Result.Success, Money.FromPounds)."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Context",
+    "desc": "Holds a reference to a strategy and delegates algorithm execution to it."
+  },
+  {
+    "name": "Strategy Interface",
+    "desc": "The common contract all concrete strategies implement."
+  },
+  {
+    "name": "Concrete Strategy",
+    "desc": "A specific algorithm. Open to extension — add new strategies without changing context."
+  }
+]

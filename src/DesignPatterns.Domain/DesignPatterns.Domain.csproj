@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>DesignPatterns.Domain</RootNamespace>
+    
+  </PropertyGroup>
+  <!-- Zero NuGet dependencies — this is intentional -->
+</Project>

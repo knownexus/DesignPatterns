@@ -1,0 +1,1 @@
+// No DI registration needed for simple command implementations

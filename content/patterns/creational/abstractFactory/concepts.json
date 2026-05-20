@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Abstract Factory",
+    "desc": "Interface declaring creation methods for each product type."
+  },
+  {
+    "name": "Concrete Factory",
+    "desc": "Implements creation methods to produce a specific family of products."
+  },
+  {
+    "name": "Product Family",
+    "desc": "A group of related products designed to work together. Factories ensure consistency across the family."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Target",
+    "desc": "The interface the client expects."
+  },
+  {
+    "name": "Adaptee",
+    "desc": "The existing class with an incompatible interface. You never modify this."
+  },
+  {
+    "name": "Adapter",
+    "desc": "Wraps the Adaptee and implements the Target. Converts calls."
+  }
+]

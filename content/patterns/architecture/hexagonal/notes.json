@@ -1,0 +1,5 @@
+[
+  "**The power**: replace any adapter with a test double. Your entire business logic can be tested without a database, email server, or broker.",
+  "**Naming convention**: Suffix driven adapters with the technology — `EfCoreOrderRepository`, `SendGridEmailSender`, `RabbitMqPublisher`.",
+  "Hexagonal Architecture and Clean Architecture express the same fundamental idea — choose whichever mental model resonates with your team."
+]

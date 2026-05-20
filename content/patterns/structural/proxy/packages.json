@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Castle.Core",
+    "desc": "Castle DynamicProxy — generate runtime proxies for AOP (Aspect-Oriented Programming). Used by Moq, NSubstitute, and many DI containers.",
+    "cmd": "dotnet add package Castle.Core"
+  },
+  {
+    "name": "Scrutor",
+    "desc": "Alternative: use Scrutor's Decorate for simple proxy-like behaviour via DI.",
+    "cmd": "dotnet add package Scrutor"
+  }
+]

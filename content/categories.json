@@ -1,0 +1,26 @@
+{
+  "architecture": {
+    "label": "Architecture",
+    "icon": "[A]",
+    "color": "#f59e0b",
+    "order": 0
+  },
+  "creational": {
+    "label": "Creational",
+    "icon": "[C]",
+    "color": "#10b981",
+    "order": 1
+  },
+  "structural": {
+    "label": "Structural",
+    "icon": "[S]",
+    "color": "#6366f1",
+    "order": 2
+  },
+  "behavioral": {
+    "label": "Behavioral",
+    "icon": "[B]",
+    "color": "#ec4899",
+    "order": 3
+  }
+}

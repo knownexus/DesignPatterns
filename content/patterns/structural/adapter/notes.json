@@ -1,0 +1,3 @@
+[
+  "**Never modify the Adaptee** — wrap it. This keeps your changes isolated and upgrade-safe."
+]

@@ -1,0 +1,5 @@
+[
+  "**Recommended for most teams**: Marten on PostgreSQL. Handles event storage, projections, snapshotting, and subscriptions with an excellent .NET API.",
+  "**EventStoreDB** is the gold standard event store but adds operational complexity. Use it for high-throughput event-driven systems.",
+  "**Schema evolution** is the hardest part of Event Sourcing. Plan your event versioning strategy (upcasting) before going to production."
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Local Transaction",
+    "desc": "Each step in a saga is a local, atomic transaction within one service. No distributed transactions needed."
+  },
+  {
+    "name": "Compensating Transaction",
+    "desc": "The undo operation for a saga step. If step N fails, run compensations for steps N-1, N-2... in reverse."
+  },
+  {
+    "name": "Choreography",
+    "desc": "Each service listens for events and autonomously decides what to do next. Decentralised but hard to visualise."
+  },
+  {
+    "name": "Orchestration",
+    "desc": "A central orchestrator explicitly sends commands to each service. Centralised, easier to debug and trace."
+  },
+  {
+    "name": "Saga State",
+    "desc": "The current progress of a long-running saga. Persisted so it can survive crashes and restarts."
+  },
+  {
+    "name": "Idempotency",
+    "desc": "Each saga step must be safe to re-execute. The orchestrator may retry failed steps."
+  }
+]

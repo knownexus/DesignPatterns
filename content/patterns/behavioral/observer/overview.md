@@ -1,0 +1,1 @@
+The Observer pattern establishes a one-to-many dependency: when a subject changes state, all registered observers are notified automatically. In .NET, this manifests as C# events, IObservable<T>, and MediatR's INotificationHandler — which is the standard approach for domain event handling.

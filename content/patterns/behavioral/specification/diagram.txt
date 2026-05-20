@@ -1,0 +1,9 @@
+
+  IsActiveSpec AND PremiumTierSpec AND HasCreditSpec(10000)
+       |                |                    |
+       v                v                    v
+  c.Active==true  c.Tier==Premium   c.CreditLimit>=10000
+                         |
+                   All combined via Expression tree
+                         |
+                   LINQ to SQL WHERE clause

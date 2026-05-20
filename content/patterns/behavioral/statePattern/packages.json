@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Stateless",
+    "desc": "Lightweight, declarative state machine library. Excellent for defining complex state flows without manual switch statements.",
+    "cmd": "dotnet add package Stateless"
+  },
+  {
+    "name": "MassTransit",
+    "desc": "MassTransit's saga state machine is ideal for distributed, persistent state machines across services.",
+    "cmd": "dotnet add package MassTransit"
+  }
+]

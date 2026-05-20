@@ -1,0 +1,9 @@
+{
+  "title": "Strategy",
+  "subtitle": "Define a family of algorithms and make them interchangeable at runtime",
+  "tags": [
+    "Behavioral",
+    "GoF"
+  ],
+  "order": 19
+}

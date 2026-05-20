@@ -1,0 +1,1 @@
+The Prototype pattern creates new objects by copying an existing instance. Useful when object creation is expensive or when you want to create variations of a pre-configured template. In modern C#, record types with 'with' expressions are the idiomatic implementation.

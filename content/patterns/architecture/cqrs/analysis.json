@@ -1,0 +1,14 @@
+{
+  "pros": [
+    "Optimise reads and writes independently",
+    "Clear intent — every operation is a named class",
+    "Simple flat DTOs for reads",
+    "Natural fit with DDD and Clean Architecture"
+  ],
+  "cons": [
+    "More classes and files",
+    "Eventual consistency complexity if using separate read DB",
+    "Overkill for simple CRUD"
+  ],
+  "when": "Use when read and write loads differ significantly, when you need multiple projections of the same data, or when your read models are simpler than your write models. Avoid in simple CRUD scenarios."
+}

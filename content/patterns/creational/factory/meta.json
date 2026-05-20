@@ -1,0 +1,9 @@
+{
+  "title": "Factory Method",
+  "subtitle": "Define an interface for creating objects — subclasses decide what to instantiate",
+  "tags": [
+    "Creational",
+    "GoF"
+  ],
+  "order": 11
+}

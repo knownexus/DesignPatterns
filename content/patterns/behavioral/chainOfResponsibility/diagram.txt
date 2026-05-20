@@ -1,0 +1,13 @@
+
+  Request --> Handler A --> Handler B --> Handler C --> null
+                 |              |              |
+              Pass on        Pass on        Handle!
+              (next())       (next())       (return result)
+
+  ASP.NET Core middleware chain:
+  
+  Request
+    |
+  ExceptionHandler --> HttpsRedirection --> Authentication
+                                               |
+                                          Authorization --> RateLimiter --> Endpoint

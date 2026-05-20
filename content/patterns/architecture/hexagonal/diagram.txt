@@ -1,0 +1,34 @@
+
+                   DRIVING ADAPTERS
+                  (they call us)
+  +------------+  +----------+  +-----------+
+  | HTTP REST  |  |  gRPC    |  | CLI Tool  |
+  | Controller |  | Handler  |  | Command   |
+  +-----+------+  +----+-----+  +-----+-----+
+        |              |              |
+        +-------+-------+-------+-----+
+                |
+                v  DRIVING PORT (interface)
+  +-------------------------------------+
+  |                                     |
+  |       APPLICATION CORE              |
+  |       (pure business logic)         |
+  |                                     |
+  |  +-----------------------------+    |
+  |  | Use Cases / Domain Logic    |    |
+  |  +-----------------------------+    |
+  |                                     |
+  +-------------------------------------+
+                |
+                |  DRIVEN PORT (interface defined by core)
+                +-------+-------+-------+
+                |               |       |
+         +------v---+   +-------v-+ +---v------+
+         | SQL DB   |   |  Email  | |  Broker  |
+         | Adapter  |   | Adapter | | Adapter  |
+         +----------+   +---------+ +----------+
+               DRIVEN ADAPTERS
+              (we call them)
+
+  TESTING: Replace every adapter with a test double.
+  The application core is 100% unit-testable.

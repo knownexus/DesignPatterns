@@ -1,0 +1,4 @@
+[
+  "**Ardalis.Specification** is the recommended package — it provides a battle-tested base with EF Core support, includes, sorting, and paging built in.",
+  "Expression trees have a small compilation cost — cache compiled predicates if called in a tight loop."
+]

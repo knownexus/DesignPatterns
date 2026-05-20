@@ -1,0 +1,1 @@
+Factory Method defines an interface for creating an object, deferring instantiation to implementing classes. Clients work with the factory interface without knowing the concrete type. Enables open/closed extension without modifying existing code.

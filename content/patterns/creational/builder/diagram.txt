@@ -1,0 +1,14 @@
+
+  EmailMessage.Create()
+      .From("system@co.com")
+      .To("user@example.com")
+      .Subject("Hello")
+      .Body("<h1>Hi</h1>", isHtml: true)
+      .WithPriority(Priority.High)
+      .Build()
+        |
+        v
+  +---------------------+
+  | EmailMessage        |
+  | (always valid)      |
+  +---------------------+

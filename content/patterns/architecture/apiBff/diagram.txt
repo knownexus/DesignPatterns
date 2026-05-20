@@ -1,0 +1,41 @@
+
+  WITHOUT GATEWAY:                    WITH API GATEWAY:
+  
+  Mobile  --> OrderSvc                Mobile  -+
+  Web     --> OrderSvc                Web     -+--> API Gateway --> OrderSvc
+  Mobile  --> InventorySvc            3rdParty-+         |-------> InventorySvc
+  Web     --> InventorySvc                               |-------> PaymentSvc
+  (N clients x M services connections)
+  
+  ---
+
+  BFF PATTERN (Backend for Frontend):
+  
+  +------------+     +------------------+
+  | Mobile App | --> | Mobile BFF       |    Compact payloads
+  +------------+     | (owned by        |    Offline-first design
+                     |  mobile team)    |    Push notifications
+                     +--------+---------+
+                              |
+  +------------+     +--------v---------+     +-------------+
+  | Web SPA    | --> | Web BFF          |     | Order Svc   |
+  +------------+     | (owned by        | --> | Inventory   |
+                     |  web team)       |     | Payment Svc |
+                     +--------+---------+     | User Svc    |
+                              |               +-------------+
+  +------------+     +--------v---------+
+  | 3rd Party  | --> | Public API GW    |    Rate limiting
+  +------------+     | (versioned, docs)|    API keys
+                     +------------------+    Throttling
+
+  GATEWAY RESPONSIBILITIES:
+  +------------------------------------------+
+  | Authentication & Authorization            |
+  | SSL Termination                           |
+  | Rate Limiting & Throttling                |
+  | Request Routing                           |
+  | Response Aggregation                      |
+  | Caching                                   |
+  | Logging & Tracing                         |
+  | Load Balancing                            |
+  +------------------------------------------+

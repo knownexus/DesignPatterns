@@ -1,0 +1,4 @@
+[
+  "**MediatR's INotificationHandler** is the standard .NET observer for domain events.",
+  "Use **Rx.NET (System.Reactive)** for stream-based, composable, real-time event processing."
+]

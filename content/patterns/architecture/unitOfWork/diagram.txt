@@ -1,0 +1,32 @@
+
+  Without Unit of Work (dangerous):
+  
+  CustomerRepo.Save(customer)  --> immediate INSERT
+  OrderRepo.Save(order)        --> immediate INSERT
+       ^
+       If this throws, customer is saved but order is not.
+       Your data is now inconsistent.
+
+  With Unit of Work (safe):
+  
+  +-------------------------------------------+
+  |           Unit of Work                    |
+  |                                           |
+  |  Track(customer)   --> [change set]       |
+  |  Track(order)      --> [change set]       |
+  |  Track(payment)    --> [change set]       |
+  |                                           |
+  |  Commit() --> BEGIN TRANSACTION           |
+  |              INSERT customer              |
+  |              INSERT order                 |
+  |              INSERT payment               |
+  |              DISPATCH domain events       |
+  |              COMMIT TRANSACTION           |
+  |           -- or ROLLBACK if any fail --   |
+  +-------------------------------------------+
+
+  EF Core DbContext IS a Unit of Work:
+  
+  _ctx.Customers.Add(customer)    // tracked
+  _ctx.Orders.Add(order)          // tracked
+  await _ctx.SaveChangesAsync()   // one atomic commit

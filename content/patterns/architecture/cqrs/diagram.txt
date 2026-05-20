@@ -1,0 +1,35 @@
+
+  HTTP Request
+     |
+     +----> COMMAND (mutates state)
+     |      PlaceOrderCommand
+     |            |
+     |      +-----v-----------+
+     |      | Command Handler |
+     |      | - Load aggregate|
+     |      | - Apply rules   |
+     |      | - Publish events|
+     |      | - Save to DB    |
+     |      +-----+-----------+
+     |            |
+     |       [Domain Events] --> Outbox --> Projections
+     |
+     +----> QUERY (reads state, no side effects)
+            GetOrderByIdQuery
+                  |
+            +-----v-----------+
+            |  Query Handler  |
+            | - Direct SQL    |
+            | - Returns DTO   |
+            | - Skips domain  |
+            +-----+-----------+
+                  |
+              [Flat DTO] --> HTTP Response
+
+  PIPELINE (every request passes through):
+  
+  Request --> LoggingBehaviour
+          --> ValidationBehaviour
+          --> TransactionBehaviour (commands only)
+          --> Handler
+          --> Response

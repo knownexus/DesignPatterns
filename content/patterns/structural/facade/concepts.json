@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Facade",
+    "desc": "The simplified interface. Orchestrates the subsystem on behalf of the client."
+  },
+  {
+    "name": "Subsystem",
+    "desc": "The complex classes the facade wraps. Still accessible directly if needed."
+  },
+  {
+    "name": "Application Service",
+    "desc": "In Clean Architecture, Application Services are facades over domain logic and infrastructure."
+  }
+]

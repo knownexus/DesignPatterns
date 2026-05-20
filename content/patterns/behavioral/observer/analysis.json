@@ -1,0 +1,13 @@
+{
+  "pros": [
+    "Loose coupling between publisher and subscribers",
+    "Runtime subscription management",
+    "Open/Closed — add handlers without changing the publisher"
+  ],
+  "cons": [
+    "Difficult to trace event flow",
+    "Memory leaks if not unsubscribed",
+    "Execution order not guaranteed"
+  ],
+  "when": "Use when a state change in one object requires updating others without those objects being tightly coupled. MediatR domain event handlers are the idiomatic .NET pattern."
+}

@@ -1,0 +1,11 @@
+{
+  "title": "API Gateway & BFF",
+  "subtitle": "Single entry point for clients — Backend for Frontend tailors responses per client type",
+  "tags": [
+    "Architecture",
+    "Microservices",
+    "API",
+    "Gateway"
+  ],
+  "order": 9
+}

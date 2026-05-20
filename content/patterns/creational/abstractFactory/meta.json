@@ -1,0 +1,9 @@
+{
+  "title": "Abstract Factory",
+  "subtitle": "Create families of related objects without specifying concrete classes",
+  "tags": [
+    "Creational",
+    "GoF"
+  ],
+  "order": 14
+}

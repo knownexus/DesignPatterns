@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Quartz.NET",
+    "desc": "Production-grade job scheduler. Supports clustered outbox processing to prevent duplicate processing across instances.",
+    "cmd": "dotnet add package Quartz"
+  },
+  {
+    "name": "Quartz.Extensions.Hosting",
+    "desc": "IHostedService integration for Quartz.NET.",
+    "cmd": "dotnet add package Quartz.Extensions.Hosting"
+  },
+  {
+    "name": "MassTransit",
+    "desc": "Alternative: MassTransit has a built-in Outbox implementation that handles all of this for you.",
+    "cmd": "dotnet add package MassTransit"
+  },
+  {
+    "name": "MassTransit.EntityFrameworkCore",
+    "desc": "MassTransit's EF Core outbox — the easiest way to get a production-ready outbox with zero custom code.",
+    "cmd": "dotnet add package MassTransit.EntityFrameworkCore"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "pros": [
+    "Undo/redo capability",
+    "Macro recording and playback",
+    "Audit logging of user actions",
+    "Deferred and queued execution"
+  ],
+  "cons": [
+    "Many command classes",
+    "Undo logic can be complex",
+    "Must store enough state to reverse"
+  ],
+  "when": "Use when you need undo/redo, audit trails of user actions, command queuing, or macro recording. Common in editors, trading platforms, and any system with reversible operations."
+}

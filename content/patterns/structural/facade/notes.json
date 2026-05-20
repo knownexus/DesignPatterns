@@ -1,0 +1,3 @@
+[
+  "Watch out for the facade becoming a **God class**. If it grows beyond ~150 lines, break it into smaller, more focused services."
+]

@@ -1,0 +1,13 @@
+{
+  "pros": [
+    "Readable fluent API",
+    "Validates on Build()",
+    "Reusable construction process",
+    "Excellent for test fixtures"
+  ],
+  "cons": [
+    "More code than simple constructors",
+    "Builder can grow large"
+  ],
+  "when": "Use for objects with 4+ parameters (especially optional ones), or when you want expressive, self-validating construction code. Essential for test data builders."
+}

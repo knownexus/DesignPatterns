@@ -1,0 +1,17 @@
+[
+  {
+    "name": "MediatR",
+    "desc": "Core library for dispatching commands and queries to their handlers.",
+    "cmd": "dotnet add package MediatR"
+  },
+  {
+    "name": "Carter",
+    "desc": "Minimal API module library that pairs beautifully with Vertical Slice — define endpoints alongside feature handlers.",
+    "cmd": "dotnet add package Carter"
+  },
+  {
+    "name": "FluentValidation",
+    "desc": "Validation rules co-located with your feature.",
+    "cmd": "dotnet add package FluentValidation"
+  }
+]

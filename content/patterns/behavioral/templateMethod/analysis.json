@@ -1,0 +1,13 @@
+{
+  "pros": [
+    "Reuses common algorithm structure",
+    "Subclasses customise only what's needed",
+    "Prevents code duplication in algorithm skeletons"
+  ],
+  "cons": [
+    "Inheritance couples base and subclasses",
+    "Hard to test individual steps in isolation",
+    "Functional alternatives are often cleaner in C#"
+  ],
+  "when": "Use when multiple classes share the same algorithm structure but differ in specific steps. Consider delegate-based pipelines as a more flexible modern alternative."
+}

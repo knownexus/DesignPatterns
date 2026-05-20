@@ -1,0 +1,15 @@
+{
+  "pros": [
+    "Complete, immutable audit trail",
+    "Time-travel queries — state at any point in time",
+    "Natural event-driven integration",
+    "Can rebuild any projection from scratch"
+  ],
+  "cons": [
+    "High complexity — not suitable for most teams",
+    "Eventual consistency on read side",
+    "Schema evolution (upcasting) is hard",
+    "Storage grows indefinitely"
+  ],
+  "when": "Use when you need an audit trail that cannot be altered, when temporal queries are a business requirement, or when you're building an event-driven system. The complexity cost is high — evaluate carefully."
+}

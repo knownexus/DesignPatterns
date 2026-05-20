@@ -1,0 +1,12 @@
+{
+  "pros": [
+    "Decouples creation from use",
+    "Open/Closed principle",
+    "Named constructors improve readability"
+  ],
+  "cons": [
+    "Can introduce unnecessary abstraction",
+    "More classes for simple cases"
+  ],
+  "when": "Use when the exact type to create isn't known until runtime, when creation logic is complex, or when you want expressive named constructors on value objects."
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Lazy Initialisation",
+    "desc": "Instance created on first access, not at startup. Use Lazy<T> for thread-safe lazy init."
+  },
+  {
+    "name": "Thread Safety",
+    "desc": "Must prevent multiple threads from creating separate instances simultaneously."
+  },
+  {
+    "name": "DI Singleton",
+    "desc": "Registering with AddSingleton<T>() in the DI container is the modern, testable equivalent."
+  }
+]

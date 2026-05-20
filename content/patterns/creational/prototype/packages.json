@@ -1,0 +1,7 @@
+[
+  {
+    "name": "(none)",
+    "desc": "C# records handle this natively with 'with' expressions. No packages needed.",
+    "cmd": "# Records are built into C# 9+"
+  }
+]

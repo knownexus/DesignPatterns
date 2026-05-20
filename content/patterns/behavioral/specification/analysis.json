@@ -1,0 +1,13 @@
+{
+  "pros": [
+    "Business rules as named, discoverable objects",
+    "Composable into complex rules",
+    "Reusable across domain and queries",
+    "EF Core translates to SQL"
+  ],
+  "cons": [
+    "Expression tree complexity",
+    "Performance overhead for complex compiled expressions"
+  ],
+  "when": "Use when you have domain rules that need names, when the same rule applies in multiple places, or when you need to build EF Core queries from composable, testable predicates."
+}

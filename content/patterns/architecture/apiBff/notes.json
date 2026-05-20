@@ -1,0 +1,6 @@
+[
+  "**YARP** is the recommended gateway for .NET teams. It's used internally at Microsoft and is extremely performant.",
+  "For **managed gateways**, consider Azure API Management, AWS API Gateway, or Kong — reduces operational overhead.",
+  "Use `AddStandardResilienceHandler()` in .NET 8 instead of manually configuring Polly — it applies retry, circuit breaker, and timeout automatically.",
+  "**BFF teams own their BFF** — the mobile team owns the mobile BFF. This eliminates coordination overhead between teams."
+]

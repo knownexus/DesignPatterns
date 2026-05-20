@@ -1,0 +1,9 @@
+{
+  "title": "Prototype",
+  "subtitle": "Clone existing objects instead of constructing from scratch",
+  "tags": [
+    "Creational",
+    "GoF"
+  ],
+  "order": 13
+}

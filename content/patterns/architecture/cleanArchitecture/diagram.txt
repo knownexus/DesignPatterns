@@ -1,0 +1,38 @@
+
+  +----------------------------------------------+
+  |  WEB / PRESENTATION                           |
+  |  Controllers, Minimal APIs, SignalR, gRPC     |
+  |  +------------------------------------------+|
+  |  |  APPLICATION                              ||
+  |  |  Commands, Queries, Handlers, Validators  ||
+  |  |  +--------------------------------------+||
+  |  |  |  DOMAIN                             |||
+  |  |  |  Entities, Value Objects            |||
+  |  |  |  Domain Events, Aggregates          |||
+  |  |  |  Repository Interfaces              |||
+  |  |  +--------------------------------------+||
+  |  +------------------------------------------+|
+  +----------------------------------------------+
+  |  INFRASTRUCTURE  (implements interfaces)      |
+  |  EF Core, Dapper, SMTP, HttpClient, Redis     |
+  +----------------------------------------------+
+
+  DEPENDENCY RULE — arrows ALWAYS point inward:
+  
+  Infrastructure  -->  Application  -->  Domain
+  Web / Presentation  -->  Application  -->  Domain
+  
+  Domain knows NOTHING about any other layer.
+  Application knows NOTHING about Infrastructure or Web.
+
+  SOLUTION STRUCTURE:
+  
+  Solution/
+  +-- Domain/           (no NuGet dependencies)
+  +-- Application/      (depends on Domain only)
+  +-- Infrastructure/   (depends on Application + Domain)
+  +-- Web/              (depends on Application)
+  +-- Tests/
+      +-- Domain.Tests/
+      +-- Application.Tests/
+      +-- Integration.Tests/

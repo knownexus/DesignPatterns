@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Event Stream",
+    "desc": "The ordered, append-only sequence of events for one aggregate. The single source of truth."
+  },
+  {
+    "name": "Rehydration",
+    "desc": "Reconstructing an aggregate's current state by replaying its event stream from the beginning (or from a snapshot)."
+  },
+  {
+    "name": "Snapshot",
+    "desc": "A cached checkpoint of aggregate state at a given version. Avoids replaying thousands of events on every load."
+  },
+  {
+    "name": "Projection",
+    "desc": "A read model derived from the event stream. Can be rebuilt at any time by replaying events."
+  },
+  {
+    "name": "Event Store",
+    "desc": "Specialised persistence for event streams. Options: EventStoreDB, Marten (PostgreSQL), custom SQL table."
+  },
+  {
+    "name": "Catch-up Subscription",
+    "desc": "Read all past events then continue receiving new ones in real time. Used to build or rebuild projections."
+  }
+]

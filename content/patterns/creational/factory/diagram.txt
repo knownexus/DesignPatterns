@@ -1,0 +1,12 @@
+
+  INotificationFactory
+       |
+  CreateNotification()
+       |
+  +----+----+
+  |         |
+  Email    Sms
+  Factory  Factory
+  |         |
+  Email    Sms
+  Notify   Notify

@@ -1,0 +1,13 @@
+
+  Client
+    |
+    v
+  OrderFacade  (single simplified interface)
+    |
+    +-- InventoryService.Reserve()
+    +-- PaymentGateway.Charge()
+    +-- ShippingService.CreateShipment()
+    +-- NotificationService.Send()
+    +-- AuditLogger.Log()
+
+  Client has NO knowledge of any subsystem.

@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Virtual Proxy",
+    "desc": "Defers creation of an expensive object until it's actually needed. Lazy loading."
+  },
+  {
+    "name": "Protection Proxy",
+    "desc": "Controls access based on permissions before delegating to the real service."
+  },
+  {
+    "name": "Caching Proxy",
+    "desc": "Returns cached results instead of calling the real service. Similar to Decorator but focuses on access control."
+  },
+  {
+    "name": "DispatchProxy",
+    "desc": ".NET's built-in mechanism for creating runtime proxies. Used by Castle DynamicProxy and similar libraries."
+  }
+]

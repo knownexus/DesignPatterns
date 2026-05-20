@@ -1,0 +1,1 @@
+The Facade pattern provides a unified, simplified interface to a complex set of subsystem classes. It doesn't prevent direct access to the subsystem, but makes common operations simple. Application Services in Clean Architecture are essentially facades.

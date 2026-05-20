@@ -1,0 +1,11 @@
+
+  Client --> IProductRepository
+                    |
+             CachedRepository     (adds caching)
+                    |
+             LoggedRepository     (adds logging)
+                    |
+             ProductRepository    (core EF Core impl)
+
+  Each wrapper calls the one below it.
+  Client sees only IProductRepository.

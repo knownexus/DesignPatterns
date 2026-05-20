@@ -1,0 +1,9 @@
+
+  Client --> IService (interface)
+               |
+           ServiceProxy  (controls access)
+               |
+           RealService   (only created/called when appropriate)
+
+  Lazy proxy: RealService not created until first use.
+  Auth proxy:  RealService only called if user is authorised.

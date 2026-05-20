@@ -1,0 +1,12 @@
+[
+  {
+    "name": "MediatR",
+    "desc": "The standard .NET mediator. Handles command dispatch, notification fan-out, and pipeline behaviours.",
+    "cmd": "dotnet add package MediatR"
+  },
+  {
+    "name": "FluentValidation",
+    "desc": "Used with MediatR's ValidationBehaviour for automatic command validation.",
+    "cmd": "dotnet add package FluentValidation"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "title": "Template Method",
+  "subtitle": "Define the skeleton of an algorithm — let subclasses fill in specific steps",
+  "tags": [
+    "Behavioral",
+    "GoF"
+  ],
+  "order": 24
+}

@@ -1,0 +1,35 @@
+
+  LAYERED (traditional):              VERTICAL SLICE:
+  
+  +---------------------------+       +------------------------+
+  |   Controllers Layer       |       | Feature: PlaceOrder/   |
+  +---------------------------+       |   Command.cs           |
+  |   Services Layer          |       |   Handler.cs           |
+  +---------------------------+       |   Validator.cs         |
+  |   Repositories Layer      |       |   Response.cs          |
+  +---------------------------+       +------------------------+
+  |   Data Access Layer       |       | Feature: CancelOrder/  |
+  +---------------------------+       |   Command.cs           |
+                                      |   Handler.cs           |
+  A change to one feature             |   Validator.cs         |
+  touches 4 layers.                   +------------------------+
+                                      | Feature: GetOrder/     |
+                                      |   Query.cs             |
+                                      |   Handler.cs           |
+                                      |   Dto.cs               |
+                                      +------------------------+
+
+  FOLDER STRUCTURE:
+  
+  Features/
+  +-- Orders/
+  |   +-- PlaceOrder/
+  |   |   +-- PlaceOrderCommand.cs    (record)
+  |   |   +-- PlaceOrderHandler.cs    (all logic here)
+  |   |   +-- PlaceOrderValidator.cs  (FluentValidation)
+  |   |   +-- PlaceOrderResponse.cs   (DTO)
+  |   +-- CancelOrder/
+  |   +-- GetOrderById/
+  |   +-- ListOrders/
+  +-- Customers/
+  +-- Payments/

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "MediatR",
+    "desc": "The standard .NET mediator library. Handles command/query dispatch and pipeline behaviours.",
+    "cmd": "dotnet add package MediatR"
+  },
+  {
+    "name": "FluentValidation",
+    "desc": "Fluent validation rules for commands. Integrates perfectly with MediatR pipeline.",
+    "cmd": "dotnet add package FluentValidation"
+  },
+  {
+    "name": "Dapper",
+    "desc": "Lightweight micro-ORM for query handlers. Much faster than EF Core for reads.",
+    "cmd": "dotnet add package Dapper"
+  }
+]

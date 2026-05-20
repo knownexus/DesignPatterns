@@ -1,0 +1,15 @@
+{
+  "pros": [
+    "No distributed transactions — each step is local",
+    "Handles long-running workflows",
+    "Supports compensation (rollback)",
+    "Survives service restarts"
+  ],
+  "cons": [
+    "Complex to design and debug",
+    "Eventual consistency — no immediate rollback",
+    "Compensating transactions must be idempotent",
+    "Harder to reason about than local transactions"
+  ],
+  "when": "Use for multi-service business processes where you need consistency across services without distributed transactions. Classic examples: order fulfilment, payment processing, user onboarding flows."
+}

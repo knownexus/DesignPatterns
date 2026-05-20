@@ -1,0 +1,4 @@
+[
+  "**ASP.NET Core middleware** is the canonical .NET implementation. Understand it deeply — it's in every .NET web app.",
+  "Order of `app.Use*()` calls is critical — authentication must come before authorisation."
+]

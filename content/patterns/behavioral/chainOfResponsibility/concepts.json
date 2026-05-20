@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Handler",
+    "desc": "Processes the request or delegates to the next handler in the chain."
+  },
+  {
+    "name": "Chain",
+    "desc": "The linked list of handlers. Built at startup, can be dynamic."
+  },
+  {
+    "name": "ASP.NET Middleware",
+    "desc": "The framework-level Chain of Responsibility for HTTP requests. Each middleware calls next()."
+  }
+]

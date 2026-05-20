@@ -1,0 +1,10 @@
+{
+  "title": "Specification",
+  "subtitle": "Encapsulate business rules as named, composable, reusable objects",
+  "tags": [
+    "Behavioral",
+    "DDD",
+    "EF Core"
+  ],
+  "order": 23
+}

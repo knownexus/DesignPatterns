@@ -1,0 +1,3 @@
+[
+  "Use **.NET 8 keyed services** (GetRequiredKeyedService) for runtime factory dispatch."
+]

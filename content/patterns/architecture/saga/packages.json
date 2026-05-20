@@ -1,0 +1,17 @@
+[
+  {
+    "name": "MassTransit",
+    "desc": "The best .NET library for implementing orchestrated sagas. Built-in state machine, persistence, retries, and compensations.",
+    "cmd": "dotnet add package MassTransit"
+  },
+  {
+    "name": "MassTransit.EntityFrameworkCore",
+    "desc": "Persist saga state to SQL Server via EF Core. Required for durable sagas.",
+    "cmd": "dotnet add package MassTransit.EntityFrameworkCore"
+  },
+  {
+    "name": "MassTransit.RabbitMQ",
+    "desc": "RabbitMQ transport for MassTransit. Required when using RabbitMQ as your broker.",
+    "cmd": "dotnet add package MassTransit.RabbitMQ"
+  }
+]

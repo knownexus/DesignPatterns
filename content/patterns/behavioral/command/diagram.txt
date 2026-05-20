@@ -1,0 +1,15 @@
+
+  Client --> TextEditor (Invoker)
+                 |
+          +------+------+
+          | Undo Stack  |
+          | Redo Stack  |
+          +------+------+
+                 |
+           ICommand
+           execute() / undo()
+           |
+  +--------+----------+
+  |        |          |
+  Insert  Delete  FormatText
+  Command Command  Command

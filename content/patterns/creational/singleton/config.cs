@@ -1,0 +1,1 @@
+services.AddSingleton<IMyService, MyService>();

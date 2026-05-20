@@ -1,0 +1,12 @@
+{
+  "pros": [
+    "Integrates incompatible interfaces",
+    "No changes to the Adaptee",
+    "Open/Closed principle"
+  ],
+  "cons": [
+    "Extra indirection layer",
+    "Can mask poor API design"
+  ],
+  "when": "Use when integrating third-party libraries or legacy code with incompatible interfaces. Never modify the Adaptee — wrap it."
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "EventStoreDB.Client",
+    "desc": "Official .NET client for EventStoreDB — a purpose-built event store database. Best choice for production Event Sourcing.",
+    "cmd": "dotnet add package EventStore.Client.Grpc.Streams"
+  },
+  {
+    "name": "Marten",
+    "desc": "PostgreSQL document/event store library. Built-in event sourcing, projections, and snapshots. Excellent DX and .NET-native.",
+    "cmd": "dotnet add package Marten"
+  },
+  {
+    "name": "SqlStreamStore",
+    "desc": "Lightweight SQL-based event store for SQL Server / PostgreSQL. Good middle ground.",
+    "cmd": "dotnet add package SqlStreamStore.MsSql"
+  }
+]

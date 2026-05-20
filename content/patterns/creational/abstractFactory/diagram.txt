@@ -1,0 +1,15 @@
+
+  IUiFactory
+  +-- CreateButton()   --> IButton
+  +-- CreateTextBox()  --> ITextBox
+  +-- CreateDialog()   --> IDialog
+       |
+  +----+----+
+  |         |
+  Dark      Light
+  Factory   Factory
+  |         |
+  +-- Dark  +-- Light
+  |   Btn   |   Btn
+  +-- Dark  +-- Light
+      Box       Box

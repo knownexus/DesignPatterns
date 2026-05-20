@@ -1,0 +1,30 @@
+version: "3.9"
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    volumes:
+      # Persist the SQLite database across container restarts
+      - db_data:/data
+      # Optional: mount content/ as a live volume so you can add patterns
+      # without rebuilding the image. Comment out if you prefer to bake
+      # content into the image.
+      - ./content:/app/content:ro
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - Database__Path=/data/patterns.db
+      - Content__Path=/app/content
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  db_data:

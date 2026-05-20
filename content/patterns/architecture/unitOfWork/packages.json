@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Microsoft.EntityFrameworkCore",
+    "desc": "EF Core IS the Unit of Work for most .NET applications. Register DbContext as IUnitOfWork.",
+    "cmd": "dotnet add package Microsoft.EntityFrameworkCore"
+  },
+  {
+    "name": "Microsoft.EntityFrameworkCore.SqlServer",
+    "desc": "SQL Server provider for EF Core.",
+    "cmd": "dotnet add package Microsoft.EntityFrameworkCore.SqlServer"
+  }
+]

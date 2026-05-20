@@ -1,0 +1,5 @@
+[
+  "**Recommended project template**: use the `CleanArchitecture` template by Jason Taylor — `dotnet new install Clean.Architecture.Solution.Template` then `dotnet new ca-sln`.",
+  "The **Application layer** should reference only `Domain` and MediatR/FluentValidation — never EF Core.",
+  "**Never reference Infrastructure from Web** directly — only register it in the DI composition root."
+]

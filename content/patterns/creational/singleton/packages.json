@@ -1,0 +1,7 @@
+[
+  {
+    "name": "(none)",
+    "desc": "Built-in DI: services.AddSingleton<T>(). No packages needed.",
+    "cmd": "# Built into Microsoft.Extensions.DependencyInjection"
+  }
+]

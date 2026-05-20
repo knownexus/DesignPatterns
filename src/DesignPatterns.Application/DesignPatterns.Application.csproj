@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>DesignPatterns.Application</RootNamespace>
+    
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Only allowed dependency from Application is Domain -->
+    <ProjectReference Include="..\DesignPatterns.Domain\DesignPatterns.Domain.csproj" />
+  </ItemGroup>
+</Project>

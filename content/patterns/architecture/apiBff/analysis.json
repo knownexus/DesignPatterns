@@ -1,0 +1,15 @@
+{
+  "pros": [
+    "Single entry point simplifies client code",
+    "Cross-cutting concerns in one place",
+    "BFF ownership reduces team coordination",
+    "Independent scaling of frontend and backend"
+  ],
+  "cons": [
+    "Gateway becomes a potential single point of failure",
+    "Additional network hop",
+    "BFF can become a bottleneck",
+    "Needs careful operational monitoring"
+  ],
+  "when": "Use an API Gateway when you have multiple downstream services and clients. Add BFF when different clients (mobile, web, partner) need differently shaped responses. Essential in microservices architectures."
+}

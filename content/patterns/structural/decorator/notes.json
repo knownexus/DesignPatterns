@@ -1,0 +1,4 @@
+[
+  "**Use Scrutor** — without it, you have to manually pass decorators through constructors which is error-prone.",
+  "Order matters: last Decorate() call = outermost wrapper = called first."
+]

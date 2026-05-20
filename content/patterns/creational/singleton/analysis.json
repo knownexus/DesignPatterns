@@ -1,0 +1,12 @@
+{
+  "pros": [
+    "Controlled single instance",
+    "Lazy initialisation"
+  ],
+  "cons": [
+    "Hard to test (global state)",
+    "Hides dependencies",
+    "Thread-safety complexity"
+  ],
+  "when": "Use for expensive-to-create, truly stateless, thread-safe services. In .NET apps prefer AddSingleton<T>() over hand-rolled singletons."
+}

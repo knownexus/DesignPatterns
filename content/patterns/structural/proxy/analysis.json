@@ -1,0 +1,13 @@
+{
+  "pros": [
+    "Lazy loading — defer expensive creation",
+    "Access control at the access point",
+    "Transparent to client code"
+  ],
+  "cons": [
+    "Extra indirection",
+    "Can be confused with Decorator",
+    "Complex with dynamic proxy libraries"
+  ],
+  "when": "Use for lazy loading expensive objects, adding authorisation checks at the access boundary, caching remote calls, or implementing AOP-style interception."
+}

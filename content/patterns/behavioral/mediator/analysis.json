@@ -1,0 +1,13 @@
+{
+  "pros": [
+    "Loose coupling — components don't reference each other",
+    "Clear request/response contract",
+    "Pipeline behaviours centralise cross-cutting concerns"
+  ],
+  "cons": [
+    "Can become a God object if abused",
+    "Request flow harder to trace statically",
+    "Stack traces go through MediatR internals"
+  ],
+  "when": "Use when you have many components that need to communicate and tight coupling between them is problematic. MediatR + CQRS is the standard approach in modern .NET applications."
+}

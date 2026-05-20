@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Aggregate Root",
+    "desc": "The entry point and guardian of an Aggregate. All external access goes through it. Guarantees invariants within the boundary."
+  },
+  {
+    "name": "Entity",
+    "desc": "An object with a unique identity that persists over time. Two entities with the same ID are the same object, even if attributes differ."
+  },
+  {
+    "name": "Value Object",
+    "desc": "An object defined entirely by its attributes. Immutable. No identity. Money, Address, Email, DateRange are classic examples. Equality is by value."
+  },
+  {
+    "name": "Domain Event",
+    "desc": "An immutable record of something that happened in the domain. Named in past tense: OrderSubmitted, PaymentFailed. Used to decouple contexts."
+  },
+  {
+    "name": "Repository",
+    "desc": "A collection-like abstraction over persistence. Lives in the Domain layer as an interface; implemented in Infrastructure."
+  },
+  {
+    "name": "Domain Service",
+    "desc": "Stateless domain logic that doesn't naturally belong to any single entity or value object. e.g. TransferFundsService."
+  },
+  {
+    "name": "Bounded Context",
+    "desc": "An explicit boundary within which a domain model applies. 'Customer' in Ordering means something different to 'Customer' in Billing."
+  },
+  {
+    "name": "Ubiquitous Language",
+    "desc": "The shared vocabulary of the domain, used identically in conversations with experts and in the code. No translation layer."
+  },
+  {
+    "name": "Anti-Corruption Layer",
+    "desc": "A translation boundary that prevents one bounded context's model from polluting another. Adapters and mappers live here."
+  }
+]

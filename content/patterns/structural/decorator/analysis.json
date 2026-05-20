@@ -1,0 +1,13 @@
+{
+  "pros": [
+    "Add behaviour without modifying the original",
+    "Composable at runtime",
+    "Single Responsibility per decorator"
+  ],
+  "cons": [
+    "Many small classes",
+    "Order of decoration matters",
+    "Debugging the chain can be tricky"
+  ],
+  "when": "Use to add cross-cutting concerns (caching, logging, retry, circuit-breaking) without modifying the original class. Scrutor makes DI-based decoration trivial."
+}

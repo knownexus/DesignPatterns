@@ -1,0 +1,1 @@
+The Adapter pattern converts the interface of a class into another interface that clients expect. It wraps an existing class (the Adaptee) with a new interface so clients can use it without modification. Common when integrating third-party libraries or wrapping legacy systems.

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Dependency Rule",
+    "desc": "Source code dependencies can only point inward. Nothing in an inner ring knows about something in an outer ring."
+  },
+  {
+    "name": "Dependency Inversion",
+    "desc": "Depend on abstractions (interfaces), not concretions. Inner layers define interfaces; outer layers implement them."
+  },
+  {
+    "name": "Use Cases / Interactors",
+    "desc": "Application-specific business rules. Orchestrate domain objects to carry out a user's intent."
+  },
+  {
+    "name": "Interface Adapters",
+    "desc": "Convert data from the form convenient for use cases into the form convenient for external agents (DB, web)."
+  },
+  {
+    "name": "Frameworks & Drivers",
+    "desc": "The outermost layer. Databases, web frameworks, UI — details that should be pluggable."
+  },
+  {
+    "name": "Testability",
+    "desc": "Because the domain and application have no framework dependencies, they can be unit tested with zero infrastructure setup."
+  }
+]

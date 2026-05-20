@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Ardalis.GuardClauses",
+    "desc": "Clean guard clause helpers (Guard.Against.Null, Guard.Against.Zero etc.) used throughout domain logic.",
+    "cmd": "dotnet add package Ardalis.GuardClauses"
+  },
+  {
+    "name": "Ardalis.Result",
+    "desc": "Result<T> type for returning success/failure without exceptions from domain methods.",
+    "cmd": "dotnet add package Ardalis.Result"
+  },
+  {
+    "name": "ErrorOr",
+    "desc": "Alternative discriminated union result type — very popular in modern DDD .NET projects.",
+    "cmd": "dotnet add package ErrorOr"
+  }
+]

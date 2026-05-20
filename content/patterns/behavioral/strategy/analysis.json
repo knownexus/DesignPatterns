@@ -1,0 +1,12 @@
+{
+  "pros": [
+    "Eliminates if/switch for algorithm selection",
+    "Open/Closed — add strategies without changing context",
+    "Strategies are independently testable"
+  ],
+  "cons": [
+    "Clients must know which strategy to select",
+    "More classes for simple cases"
+  ],
+  "when": "Use when you have multiple variations of an algorithm, when you want to eliminate conditional logic for algorithm selection, or when algorithms need to be swappable at runtime."
+}

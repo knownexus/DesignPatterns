@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Change Tracking",
+    "desc": "The UoW records all new, modified, and deleted objects. Nothing is sent to the database until Commit()."
+  },
+  {
+    "name": "Identity Map",
+    "desc": "Ensures only one object instance exists per database row within a transaction. EF Core's DbContext implements this."
+  },
+  {
+    "name": "Atomic Commit",
+    "desc": "All tracked changes are written in a single database transaction. All succeed or all roll back."
+  },
+  {
+    "name": "DbContext as UoW",
+    "desc": "Entity Framework Core's DbContext is a complete Unit of Work implementation. You rarely need to build one from scratch."
+  },
+  {
+    "name": "Domain Event Dispatch",
+    "desc": "After a successful commit, UoW can dispatch domain events — ensuring events only fire after data is safely persisted."
+  }
+]

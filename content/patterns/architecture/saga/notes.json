@@ -1,0 +1,6 @@
+[
+  "**MassTransit's saga state machine** is the recommended approach for orchestrated sagas in .NET — it handles persistence, retries, timeouts, and concurrency.",
+  "Use **choreography for simple 2-3 step flows** and **orchestration for 4+ steps** where traceability matters.",
+  "Every saga step must be **idempotent**. The orchestrator may retry any step if a response is lost.",
+  "Design your **compensating transactions** before implementing the happy path."
+]

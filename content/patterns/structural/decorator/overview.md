@@ -1,0 +1,1 @@
+The Decorator pattern wraps an object in another object that adds behaviour before or after delegating to the original. It's a flexible alternative to subclassing. In .NET, cross-cutting concerns like caching, logging, retrying, and circuit-breaking are all implemented as decorators.

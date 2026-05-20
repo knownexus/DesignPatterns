@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Subject",
+    "desc": "Maintains observer list and notifies them of changes. With MediatR, the aggregate raises events; MediatR is the subject."
+  },
+  {
+    "name": "Observer",
+    "desc": "Implements the notification interface. INotificationHandler<TEvent> in MediatR."
+  },
+  {
+    "name": "Loose Coupling",
+    "desc": "Subjects don't reference observers directly. They're decoupled through the event type."
+  }
+]

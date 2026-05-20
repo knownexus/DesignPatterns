@@ -1,0 +1,9 @@
+{
+  "title": "Singleton",
+  "subtitle": "One instance, globally accessible",
+  "tags": [
+    "Creational",
+    "GoF"
+  ],
+  "order": 10
+}

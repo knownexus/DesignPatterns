@@ -1,0 +1,12 @@
+{
+  "pros": [
+    "Avoids expensive re-initialisation",
+    "Clean template pattern",
+    "Records make it trivial"
+  ],
+  "cons": [
+    "Shallow vs deep clone confusion",
+    "Circular references are complex to clone"
+  ],
+  "when": "Use when object creation is expensive and you can start from a pre-configured template. Records with 'with' are the idiomatic modern C# approach."
+}

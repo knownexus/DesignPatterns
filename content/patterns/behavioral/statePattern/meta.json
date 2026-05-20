@@ -1,0 +1,9 @@
+{
+  "title": "State",
+  "subtitle": "Allow an object to alter its behaviour when its internal state changes",
+  "tags": [
+    "Behavioral",
+    "GoF"
+  ],
+  "order": 25
+}

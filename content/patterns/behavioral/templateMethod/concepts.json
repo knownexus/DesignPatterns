@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Template Method",
+    "desc": "The invariant part of the algorithm. Defined in the abstract base class. Calls abstract steps in order."
+  },
+  {
+    "name": "Abstract Step",
+    "desc": "A step that subclasses must implement."
+  },
+  {
+    "name": "Hook",
+    "desc": "A virtual step with a default (often empty) implementation. Subclasses can optionally override it."
+  }
+]

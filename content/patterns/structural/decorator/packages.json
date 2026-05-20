@@ -1,0 +1,7 @@
+[
+  {
+    "name": "Scrutor",
+    "desc": "Makes DI-based decoration trivial. services.Decorate<IFoo, FooDecorator>(). Essential when using the Decorator pattern with .NET DI.",
+    "cmd": "dotnet add package Scrutor"
+  }
+]

@@ -1,0 +1,3 @@
+[
+  "For simple strategy dispatch, **delegate dictionaries** (Func<T,T>) are cleaner than full interface hierarchies."
+]

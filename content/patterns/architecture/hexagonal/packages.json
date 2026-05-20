@@ -1,0 +1,17 @@
+[
+  {
+    "name": "(none required)",
+    "desc": "The Application Core is pure C# — no NuGet packages. Only adapters need technology-specific packages.",
+    "cmd": "# No packages for the core"
+  },
+  {
+    "name": "xUnit + NSubstitute",
+    "desc": "For testing: xUnit as test framework, NSubstitute for creating test doubles of your ports.",
+    "cmd": "dotnet add package NSubstitute"
+  },
+  {
+    "name": "Bogus",
+    "desc": "Generates realistic fake data for tests. Excellent for building test adapters.",
+    "cmd": "dotnet add package Bogus"
+  }
+]

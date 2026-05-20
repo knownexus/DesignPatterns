@@ -1,0 +1,10 @@
+{
+  "title": "Vertical Slice Architecture",
+  "subtitle": "Organise code by feature, not by technical layer",
+  "tags": [
+    "Architecture",
+    "Feature",
+    "Pragmatic"
+  ],
+  "order": 8
+}

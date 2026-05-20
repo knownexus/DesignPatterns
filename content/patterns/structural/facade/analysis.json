@@ -1,0 +1,12 @@
+{
+  "pros": [
+    "Simplifies client code",
+    "Decouples clients from subsystem",
+    "Good for orchestration logic"
+  ],
+  "cons": [
+    "Can become a God class",
+    "May hide useful complexity from clients"
+  ],
+  "when": "Use when a complex subsystem needs a simple entry point for common operations. Application Services in Clean Architecture serve this role naturally."
+}

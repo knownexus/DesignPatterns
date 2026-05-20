@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Vertical Slice",
+    "desc": "A feature that cuts through all technical layers. One slice = one use case. Fully self-contained."
+  },
+  {
+    "name": "Feature Cohesion",
+    "desc": "High coupling within a feature is fine. Low coupling between features is the goal."
+  },
+  {
+    "name": "Minimal Abstraction",
+    "desc": "You don't need IRepository, IService, etc. The handler directly uses DbContext for reads. Domain logic stays in aggregates."
+  },
+  {
+    "name": "Shared Kernel",
+    "desc": "Common infrastructure (DbContext, MediatR, behaviours) lives in a shared location. Domain logic stays in domain."
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "title": "Command",
+  "subtitle": "Encapsulate a request as an object — enables undo, queuing, and logging",
+  "tags": [
+    "Behavioral",
+    "GoF"
+  ],
+  "order": 26
+}

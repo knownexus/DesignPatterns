@@ -1,0 +1,1 @@
+// No configuration needed — use C# 9+ records

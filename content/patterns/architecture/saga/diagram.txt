@@ -1,0 +1,47 @@
+
+  CHOREOGRAPHY (event-driven, decentralised):
+  
+  OrderService    InventoryService    PaymentService    ShipmentService
+      |                  |                  |                 |
+  [OrderPlaced] -------> |                  |                 |
+                    [StockReserved] ------> |                 |
+                         |            [PaymentTaken] -------> |
+                         |                  |           [OrderShipped]
+      |<---------------------------------------------------- |
+  [OrderComplete]
+  
+  FAILURE: PaymentFailed event triggers compensating transactions:
+  InventoryService listens for PaymentFailed -> ReleaseStock
+  
+  ---
+  
+  ORCHESTRATION (centralised, recommended):
+  
+  +---------------------+
+  |   OrderSaga         |  (the orchestrator)
+  |   State: Created    |
+  +----------+----------+
+             |
+             | 1. ReserveStockCommand
+             v
+  +----------+----------+
+  |  InventoryService   |
+  +----------+----------+
+             |
+             | 2. StockReservedEvent (success) or StockReservedFailed
+             v
+  +----------+----------+
+  |   OrderSaga         |  State: StockReserved
+  +----------+----------+
+             |
+             | 3. ProcessPaymentCommand
+             v
+  +----------+----------+
+  |   PaymentService    |
+  +----------+----------+
+             |
+             | 4. PaymentCompletedEvent (or PaymentFailed)
+             v
+  +----------+----------+
+  |   OrderSaga         |  State: Complete (or -> CompensateStock)
+  +---------------------+

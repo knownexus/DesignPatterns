@@ -1,0 +1,1 @@
+The Singleton pattern ensures a class has only one instance and provides a global access point to it. In modern .NET, the DI container manages object lifetime — prefer registering as a singleton over hand-rolling this pattern.

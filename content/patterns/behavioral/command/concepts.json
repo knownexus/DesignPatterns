@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Invoker",
+    "desc": "Triggers command execution and manages the undo/redo stacks."
+  },
+  {
+    "name": "Command",
+    "desc": "Encapsulates the action. Stores receiver reference and all data needed to execute AND undo."
+  },
+  {
+    "name": "Receiver",
+    "desc": "The object the command acts upon (the Document, the Database, etc.)."
+  },
+  {
+    "name": "Undo Stack",
+    "desc": "A stack of executed commands. Pop and call Undo() to reverse."
+  }
+]

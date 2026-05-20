@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Dual-Write Problem",
+    "desc": "It is impossible to atomically write to a database AND publish to a broker in one operation. One of them can fail."
+  },
+  {
+    "name": "Outbox Table",
+    "desc": "A table in your database that stores events to be published. Written in the same transaction as your domain change."
+  },
+  {
+    "name": "Outbox Processor",
+    "desc": "A background job (Quartz.NET or IHostedService) that polls the Outbox and publishes events to the broker."
+  },
+  {
+    "name": "At-Least-Once Delivery",
+    "desc": "Events may be delivered more than once. Consumers must handle duplicates gracefully (idempotency)."
+  },
+  {
+    "name": "Idempotent Consumer",
+    "desc": "A consumer that produces the same result regardless of how many times it processes the same event. Use an Inbox table."
+  },
+  {
+    "name": "Inbox Pattern",
+    "desc": "The consumer-side complement to Outbox. Store processed message IDs in an Inbox table to deduplicate re-deliveries."
+  }
+]

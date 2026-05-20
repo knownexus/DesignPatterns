@@ -1,0 +1,5 @@
+[
+  "**No external packages required for pure DDD** — Value Objects, Entities, and Aggregates are plain C# classes.",
+  "Keep the Domain project with **zero external NuGet dependencies**. The only allowed packages are tiny utilities like GuardClauses.",
+  "Ubiquitous Language is free — just rename your classes to match what the business calls things."
+]

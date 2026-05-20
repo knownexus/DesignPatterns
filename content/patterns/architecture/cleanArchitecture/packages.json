@@ -1,0 +1,22 @@
+[
+  {
+    "name": "MediatR",
+    "desc": "Implements the mediator pattern for Commands and Queries. Essential for Clean Architecture in .NET.",
+    "cmd": "dotnet add package MediatR"
+  },
+  {
+    "name": "MediatR.Extensions.Microsoft.DependencyInjection",
+    "desc": "DI integration for MediatR. Included in MediatR 12+ automatically.",
+    "cmd": "dotnet add package MediatR"
+  },
+  {
+    "name": "FluentValidation.AspNetCore",
+    "desc": "Validation library that integrates with MediatR pipeline behaviours.",
+    "cmd": "dotnet add package FluentValidation.AspNetCore"
+  },
+  {
+    "name": "Microsoft.EntityFrameworkCore.SqlServer",
+    "desc": "EF Core SQL Server provider for Infrastructure layer.",
+    "cmd": "dotnet add package Microsoft.EntityFrameworkCore.SqlServer"
+  }
+]

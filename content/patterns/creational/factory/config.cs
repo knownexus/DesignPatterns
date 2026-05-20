@@ -1,0 +1,1 @@
+services.AddKeyedTransient<INotification, EmailNotification>("email");

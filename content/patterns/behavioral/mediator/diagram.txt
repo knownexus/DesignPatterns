@@ -1,0 +1,25 @@
+
+  WITHOUT MEDIATOR:     WITH MEDIATOR:
+  
+  A <--> B              A -+
+  A <--> C              B -+--> Mediator --> correct handler
+  B <--> C              C -+
+  B <--> D              D -+
+  (N*N dependencies)    (N dependencies)
+
+  MediatR Pipeline:
+  
+  sender.Send(command)
+       |
+  +----v------------------------------------+
+  |  LoggingBehaviour                       |
+  |  +--------------------------------------+|
+  |  |  ValidationBehaviour                 ||
+  |  |  +----------------------------------+||
+  |  |  |  TransactionBehaviour            |||
+  |  |  |  +------------------------------+|||
+  |  |  |  |  CommandHandler              ||||
+  |  |  |  +------------------------------+|||
+  |  |  +----------------------------------+||
+  |  +--------------------------------------+|
+  +------------------------------------------+

@@ -1,0 +1,1 @@
+The Specification pattern encapsulates a business rule as an object. Specifications can be combined using And, Or, and Not to build complex rules from simple named ones. In DDD they express domain rules; with EF Core they translate to database queries.

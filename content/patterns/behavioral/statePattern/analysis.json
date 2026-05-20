@@ -1,0 +1,13 @@
+{
+  "pros": [
+    "Eliminates state-based switch statements",
+    "Each state encapsulates its own behaviour",
+    "Easy to add new states without modifying others"
+  ],
+  "cons": [
+    "Many small state classes for simple flows",
+    "Transitions can be hard to visualise",
+    "Stateless library recommended over hand-rolled"
+  ],
+  "when": "Use when an object's behaviour changes significantly based on its state, and you have 3+ states with different valid operations per state. The State pattern replaces complex switch/if-else chains."
+}

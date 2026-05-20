@@ -1,0 +1,7 @@
+
+  Original instance (template)
+       |
+       +-- Clone() / with {}
+       |
+  New instance (independent copy)
+  Modify as needed.

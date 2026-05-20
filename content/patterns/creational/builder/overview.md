@@ -1,0 +1,1 @@
+The Builder pattern separates the construction of a complex object from its representation. Ideal for objects with many optional parameters — eliminates telescoping constructors and ensures the object is always in a valid state when Build() is called.

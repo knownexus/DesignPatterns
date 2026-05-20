@@ -1,0 +1,11 @@
+
+  +------------------------+
+  |     Singleton          |
+  |  - static _instance    |
+  |  - private ctor        |
+  |  + Instance property   |
+  +------------------------+
+           |
+  Client A -+
+  Client B -+-> same object reference
+  Client C -+

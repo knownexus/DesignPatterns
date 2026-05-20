@@ -1,0 +1,9 @@
+{
+  "title": "Facade",
+  "subtitle": "Simplify a complex subsystem behind a single interface",
+  "tags": [
+    "Structural",
+    "GoF"
+  ],
+  "order": 17
+}

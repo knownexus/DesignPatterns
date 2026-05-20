@@ -1,0 +1,6 @@
+[
+  "**You don't need a repository layer** for reads — query handlers can use DbContext directly with AsNoTracking().",
+  "**Shared code goes in `/Common` or `/Shared`** — things like base classes, behaviours, and domain primitives.",
+  "This is Jimmy Bogard's pattern. His 'ContosoUniversity' sample repo on GitHub is the canonical reference.",
+  "Pair with **REPR pattern** (Request-Endpoint-Response) from Ardalis for clean Minimal API organisation."
+]

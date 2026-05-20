@@ -1,0 +1,9 @@
+{
+  "title": "Chain of Responsibility",
+  "subtitle": "Pass a request along a chain of handlers until one processes it",
+  "tags": [
+    "Behavioral",
+    "GoF"
+  ],
+  "order": 22
+}

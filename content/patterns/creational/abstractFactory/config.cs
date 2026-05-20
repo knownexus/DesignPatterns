@@ -1,0 +1,2 @@
+// appsettings.json
+{ "CloudProvider": "Azure" }

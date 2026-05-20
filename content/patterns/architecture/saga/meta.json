@@ -1,0 +1,11 @@
+{
+  "title": "Saga Pattern",
+  "subtitle": "Manage long-running distributed transactions across multiple services",
+  "tags": [
+    "Architecture",
+    "Distributed",
+    "Microservices",
+    "Consistency"
+  ],
+  "order": 6
+}

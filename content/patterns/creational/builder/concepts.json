@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Fluent Interface",
+    "desc": "Each setter returns 'this', enabling readable method chaining."
+  },
+  {
+    "name": "Validation on Build",
+    "desc": "Build() is the single enforcement point — throws if required fields are missing."
+  },
+  {
+    "name": "Test Data Builder",
+    "desc": "Builders with sensible defaults are the best way to construct domain objects in tests."
+  }
+]

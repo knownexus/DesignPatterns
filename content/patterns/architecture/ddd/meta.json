@@ -1,0 +1,11 @@
+{
+  "title": "Domain-Driven Design (DDD)",
+  "subtitle": "Structure code around the business domain — not the database or framework",
+  "tags": [
+    "Architecture",
+    "Domain",
+    "Enterprise",
+    "Strategic"
+  ],
+  "order": 0
+}

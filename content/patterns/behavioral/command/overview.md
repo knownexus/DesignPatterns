@@ -1,0 +1,3 @@
+The Command pattern encapsulates a request as an object with all the information needed to execute or undo it. Enables operation queuing, logging of user actions, and undo/redo stacks.
+
+Note: this is the GoF Command pattern — distinct from CQRS Commands (which share the name but different intent). GoF Commands focus on encapsulation for undo/redo; CQRS Commands focus on intent-based state mutation.

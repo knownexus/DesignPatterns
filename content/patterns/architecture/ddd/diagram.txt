@@ -1,0 +1,32 @@
+
+  STRATEGIC DESIGN — Bounded Contexts
+  +---------------------------------------------------+
+  |                  Your Domain                      |
+  |  +-----------+   +-----------+   +------------+  |
+  |  |  Ordering |   | Inventory |   |  Payments  |  |
+  |  |  Context  |<->| Context   |<->|  Context   |  |
+  |  +-----------+   +-----------+   +------------+  |
+  |        |                                |         |
+  |  +-----v--------------------------------v------+  |
+  |  |          Anti-Corruption Layer (ACL)        |  |
+  |  |    Translates between contexts safely       |  |
+  |  +--------------------------------------------+  |
+  +---------------------------------------------------+
+
+  TACTICAL DESIGN — Inside a Bounded Context
+  +------------------------------------------+
+  |  Aggregate (consistency boundary)         |
+  |  +--------------------------------------+ |
+  |  | Order  <-- Aggregate Root            | |
+  |  |   |-- OrderId    (Value Object)      | |
+  |  |   |-- CustomerId (Value Object)      | |
+  |  |   |-- OrderLines (list of Entities)  | |
+  |  |   +-- Money      (Value Object)      | |
+  |  +--------------------------------------+ |
+  |  Raises: OrderSubmittedEvent              |
+  +------------------------------------------+
+             |
+             v
+       +-----+-----+
+       | Event Bus |   (fan-out to other bounded contexts)
+       +-----------+

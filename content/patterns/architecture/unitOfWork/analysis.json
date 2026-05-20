@@ -1,0 +1,14 @@
+{
+  "pros": [
+    "Atomic commits — no partial writes",
+    "Single point to dispatch domain events",
+    "Consistent identity map across a request",
+    "Integrates naturally with EF Core"
+  ],
+  "cons": [
+    "Long transactions increase lock contention",
+    "Not needed if using simple CRUD without cross-aggregate operations",
+    "DbContext lifetime must be managed carefully (scope per request)"
+  ],
+  "when": "Always use when you need to save multiple aggregate changes atomically. With EF Core this is automatic — just call SaveChangesAsync(). Becomes explicit when you need to dispatch domain events post-commit."
+}

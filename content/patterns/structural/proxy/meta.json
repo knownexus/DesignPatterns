@@ -1,0 +1,9 @@
+{
+  "title": "Proxy",
+  "subtitle": "Control access to an object — add behaviour at the access point",
+  "tags": [
+    "Structural",
+    "GoF"
+  ],
+  "order": 18
+}

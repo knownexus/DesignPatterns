@@ -1,0 +1,9 @@
+{
+  "title": "Adapter",
+  "subtitle": "Make incompatible interfaces work together",
+  "tags": [
+    "Structural",
+    "GoF"
+  ],
+  "order": 15
+}

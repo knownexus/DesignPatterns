@@ -1,0 +1,4 @@
+[
+  "For simple cases, **Scrutor's Decorate** achieves the same result as a manually coded proxy.",
+  "Castle DynamicProxy is used internally by **Moq** and **NSubstitute** — you may already have it transitively."
+]

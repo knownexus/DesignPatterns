@@ -1,0 +1,5 @@
+[
+  "**Commands** should live in `Application/Features/Orders/Commands/`. **Queries** in `Application/Features/Orders/Queries/`.",
+  "Query handlers can **skip the domain entirely** — use Dapper or raw SQL for maximum read performance.",
+  "Register pipeline behaviours in order: Logging → Validation → Transaction → Handler."
+]

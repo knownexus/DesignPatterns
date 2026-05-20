@@ -1,0 +1,11 @@
+{
+  "title": "Outbox Pattern",
+  "subtitle": "Atomically save data and publish events — guarantee at-least-once delivery",
+  "tags": [
+    "Messaging",
+    "Reliability",
+    "Distributed",
+    "Microservices"
+  ],
+  "order": 3
+}

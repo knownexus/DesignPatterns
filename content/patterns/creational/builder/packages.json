@@ -1,0 +1,7 @@
+[
+  {
+    "name": "(none)",
+    "desc": "Pure C# — no packages. Bogus can help generate realistic fake data for test builders.",
+    "cmd": "dotnet add package Bogus"
+  }
+]

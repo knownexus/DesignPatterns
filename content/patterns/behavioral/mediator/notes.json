@@ -1,0 +1,4 @@
+[
+  "**Inject ISender** (not IMediator) into controllers — ISender is the minimal interface for Send().",
+  "`IPublisher` is for publishing notifications. Separate interfaces follow Interface Segregation Principle."
+]

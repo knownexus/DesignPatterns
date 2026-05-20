@@ -1,0 +1,14 @@
+{
+  "pros": [
+    "100% testable core without infrastructure",
+    "Swap any adapter without touching business logic",
+    "Forces explicit interface design",
+    "Works with any framework or database"
+  ],
+  "cons": [
+    "More interfaces and classes to maintain",
+    "Can be verbose for simple use cases",
+    "Requires discipline to keep adapters out of the core"
+  ],
+  "when": "Use when you need maximum testability, when you anticipate changing technology (databases, frameworks, brokers), or when you want explicit, technology-free expression of what your system needs."
+}
